@@ -27,4 +27,3 @@ This project fine-tunes the **YOLOv11** object detection model on a custom PPE d
 - **Base model:** YOLOv11s (Ultralytics)  
 - **Framework:** PyTorch
 
-- 
